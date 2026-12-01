@@ -6,7 +6,7 @@
 <template>
 
 <section id="after-school-art-class">
-      <h3 class="desc-header">The After School Art Class</h3>
+      <h3 class="desc-header">The After-School Art Class</h3>
       <ul class="info-list">
         <li>
           <img src="@/components/icons/bi--people-fill.svg" alt="Group Icon" />
