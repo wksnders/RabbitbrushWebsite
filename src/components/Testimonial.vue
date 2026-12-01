@@ -11,10 +11,6 @@ const props = defineProps({
 
 <template>
   <div class="testimonial">
-    <div class="testimonial-header">
-      <UserIcon class="icon" />
-      <h4>{{quoteObj.name}} Says:</h4>
-    </div>
     <div class="testimonial-body">
       <p>{{quoteObj.quote}}</p>
     </div>
