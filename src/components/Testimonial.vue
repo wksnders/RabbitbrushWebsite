@@ -12,7 +12,7 @@ const props = defineProps({
 <template>
   <div class="testimonial">
     <div class="testimonial-body">
-      <p>{{quoteObj.quote}}</p>
+      <p>{{quoteObj.quote}} - {{quoteObj.name}}</p>
     </div>
   </div>
 </template>
