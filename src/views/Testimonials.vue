@@ -3,7 +3,7 @@ import Testimonial from '@/components/Testimonial.vue'
 const base = import.meta.env.BASE_URL
 
 const testimonials = [
-  { name: 'Trista E.': `These classes are incredible! My kids are having so much fun, and our house is filled with the beautiful art that they're creating. They're so proud to show off their artwork to everyone who comes to visit.` },
+  {`These classes are incredible! My kids are having so much fun, and our house is filled with the beautiful art that they're creating. They're so proud to show off their artwork to everyone who comes to visit.` - Trista E },
   { name: 'Nicole Nuzman Laird', quote: `My daughter is gaining a lot of confidence while exploring a variety of mediums and techniques. I highly recommend these classes.` },
   { name: 'Petrea Harris Loertscher', quote: `My little girl can't wait to take another class.` },
   { name: 'Caitlin Stevenson', quote: `My daughter loves taking art classes from Annette.` },
