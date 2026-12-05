@@ -23,7 +23,7 @@ const base = import.meta.env.BASE_URL
         alt="Placeholder right"
         class="float-right-img"
       />
-        <p class="about-text">To enroll in any class, or get further information, please text message or call Annette at 801-879-7743.</p>
+        <p class="about-text">To enroll in any class or get further information, please text message or call Annette at 801-879-7743.</p>
     </section>
 
   </article>
