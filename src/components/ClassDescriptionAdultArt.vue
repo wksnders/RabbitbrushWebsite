@@ -27,20 +27,21 @@
         </li>
       </ul>
       <p class="desc-text">Tuition is due at the beginning of each class attended. Watercolor paper or Drawing Paper, 8 X 10 stretched
-        canvases, paints, pens, etc. and other necessary supplies are provided free of charge for the projects in this class.
+        canvases, paints, pens, etc., and other necessary supplies are provided free of charge for the projects in this class.
         <strong>You pay only for the classes you attend.</strong> You may quit at any time.
       </p>
-      <p class="desc-text">Adult Class students learn various mediums such as pen & ink or graphite drawing skills, Watercolors and or Acrylic
-        painting, etc.  Students may bring their own projects to work on, or join in teacher led group projects that as a class
+      <p class="desc-text">Adult Class students learn various mediums such as pen & ink or graphite drawing skills, watercolors and/or acrylic
+        painting, etc.  Students may bring their own projects to work on, or join in teacher-led group projects that as a class
         they decide they would like to learn.  Any student who does not want to do the project that the majority of the students
-        in class want to do, will be given alternative ideas for individual teacher supervised projects instead. </p>
+        in class want to do, will be given alternative ideas for individual teacher-supervised projects instead. </p>
       <p class="desc-text">The adult class is designed to accommodate people with a busy schedule. You only pay for the classes you attend;
-        tuition is due at the beginning of each class. I send out a weekly reminder text message, to people who are signed
+        tuition is due at the beginning of each class. I send out a weekly reminder text message to people who are signed
         up for this service, and students reply to my text to let me know if they plan on attending or not. If an interested
-        person is not signed up with me to receive a reminder text message, they are responsible to call or text me before
-        5:00 P.M. to let me know if they plan to attend that night. <strong class="underline"> If no students have texted or called or replied to me by
-        5:00 P.M. on Thursday that they plan on attending, the class may be cancelled for that night, and I will not guarantee
+        person is not signed up with me to receive a reminder text message, they are responsible for calling or texting me before
+        5:00 P.M. to let me know if they plan to attend that night. <strong class="underline"> If no students have texted, called, or replied to me by
+        5:00 P.M. on Thursday that they plan on attending, the class may be canceled for that night, and I will not guarantee
         that the studio will be open for that night. </strong>  </p>
+      <p class="desc-text"> I offer stand-alone <strong class="underline"> Group Paint Nights </strong> as my personal schedule permits. Group sizes ranging from 3 or 4 to 10 are welcome, and personalized painting subjects are available. Prices are determined by the size of the group and the art medium chosen for the project. Feel free to text me any questions you have or to discuss how to schedule your party. </p>
     </section>
 </template>
 
