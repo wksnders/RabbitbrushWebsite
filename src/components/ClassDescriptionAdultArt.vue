@@ -31,9 +31,9 @@
         <strong>You pay only for the classes you attend.</strong> You may quit at any time.
       </p>
       <p class="desc-text">Adult Class students learn various mediums such as pen & ink or graphite drawing skills, watercolors and/or acrylic
-        painting, etc.  Students may bring their own projects to work on, or join in teacher-led group projects that as a class
-        they decide they would like to learn.  Any student who does not want to do the project that the majority of the students
-        in class want to do, will be given alternative ideas for individual teacher-supervised projects instead. </p>
+        painting, etc.  Each class begins with a 15-minute "mini-lesson" to improve art skills. Students can then continue to build on the weekly skills demonstrated or move on to a personal project of their own. Alternately, they can join in teacher-led group projects that are decided on as a class.
+        Any student who does not want to do the project that the majority of the students
+        in class want to do will be offered alternative ideas for individual teacher-supervised projects instead. </p>
       <p class="desc-text">The adult class is designed to accommodate people with a busy schedule. You only pay for the classes you attend;
         tuition is due at the beginning of each class. I send out a weekly reminder text message to people who are signed
         up for this service, and students reply to my text to let me know if they plan on attending or not. If an interested
