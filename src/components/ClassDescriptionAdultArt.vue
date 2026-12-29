@@ -41,7 +41,8 @@
         5:00 P.M. to let me know if they plan to attend that night. <strong class="underline"> If no students have texted, called, or replied to me by
         5:00 P.M. on Thursday that they plan on attending, the class may be canceled for that night, and I will not guarantee
         that the studio will be open for that night. </strong>  </p>
-      <p class="desc-text"> I offer stand-alone <strong class="underline"> Group Paint Nights </strong> as my personal schedule permits. Group sizes ranging from 3 or 4 to 10 are welcome, and personalized painting subjects are available. Prices are determined by the size of the group and the art medium chosen for the project. Feel free to text me any questions you have or to discuss how to schedule your party. </p>
+      <p class="desc-text"> I offer stand-alone <strong class="underline"> Group Paint Nights </strong> as my personal schedule permits. Group sizes ranging from 3 or 4 to 10 are welcome, and personalized painting subjects are available. 
+        Prices are determined by the size of the group and the art medium chosen for the project. Feel free to text me any questions you have or to discuss how to schedule your party. </p>
     </section>
 </template>
 
